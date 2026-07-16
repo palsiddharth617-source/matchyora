@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Create Profile | Matchyora</title>
+
+  <meta name="description" content="Create your Matchyora profile. Add your Instagram profile, answer fun quiz questions, and connect through meaning, not swipes." />
+  <meta name="keywords" content="Matchyora, create profile, quiz dating app, instagram profile dating" />
+  <meta name="author" content="Matchyora" />
+
+  <link rel="stylesheet" href="createprofile.css" />
+</head>
+
+<body>
+
+<main class="profile-container" id="profileContainer">
+
+  <header class="header" id="profileHeader">
+    <img src="logo.jpeg" alt="Matchyora Logo" id="appLogo">
+    <h1 id="pageTitle">Create Your Profile</h1>
+    <p id="pageSubtitle">Connections through quizzes, not swipes</p>
+  </header>
+<section class="card">
+  <h2>Your Name</h2>
+  <p class="hint">This will be visible to others</p>
+
+  <input
+    type="text"
+    id="userName"
+    placeholder="Enter your name"
+    autocomplete="off"
+  >
+
+  <small id="nameError" class="inline-error"></small>
+  <h2>Your Zangi Number   !!"NOT PERSONAL" !!</h2>
+  <p class="hint">Only visible when User Answer all four questions correctly</p>
+
+  <input
+    type="text"
+    id="userzanginumber"
+    placeholder="Enter your Zangi number"
+    autocomplete="off"
+  >
+  <small class="path" id="instagramPathHelp">
+        Path: Install Zangi → Create Account  → They will give you number(free of cost)
+      </small>
+
+  <small id="nameError" class="inline-error"></small>
+</section>
+</section>
+
+
+
+  <section class="card" id="instagramSection">
+    <h2 id="instagramTitle">Instagram Profile</h2>
+    <p class="hint" id="instagramHint">Add your Instagram profile link</p>
+
+    <div class="insta-box" id="instaBox">
+      <label for="instagramLinkInput" id="instagramLabel">
+        Instagram Profile URL
+      </label>
+
+      <input 
+        type="url" 
+        id="instagramLinkInput"
+        placeholder="https://instagram.com/yourusername"
+        required
+      />
+
+      <small class="path" id="instagramPathHelp">
+        Path: Instagram → Profile → Share Profile → Copy Link → Paste here
+      </small>
+    </div>
+
+    <p class="disclaimer" id="instagramDisclaimer">
+      This profile link will be visible to others. You will also be able to see their Instagram profile link.
+      <br><strong>This is only for ID verification & profile reference for Users only,We do not acess it.</strong>
+    </p>
+  </section>
+
+  <section class="card" id="bioSection">
+  <h2>Your Bio</h2>
+
+  <textarea
+    id="bioInput"
+    name="bio"
+    minlength="20"
+    maxlength="150"
+    placeholder="Tell something about yourself in 20–150 characters. Keep it real, simple, and honest."
+    required
+  ></textarea>
+
+  <small id="bioCounter">0 / 150 characters</small>
+   </section>
+
+  <section class="card" id="quizSection">
+    <h2 id="quizTitle">Your Quiz Questions</h2>
+
+    <div class="question" id="questionOne">
+      <label for="q1AnswerInput">1. If You Know You Know (One word Alphabet only)</label>
+
+      <input 
+        type="text" 
+        id="q1Answer"
+        placeholder="Answer (e.g. Parents 'max 10 characters')"
+      >
+
+      <small>Hint shown to others</small>
+
+      <input 
+        type="text"
+        id="q1Hint"
+        placeholder="Hint (e.g. Persons I love the most 'max 50 characters')"
+      >
+    </div>
+
+    <div class="question" id="questionTwo">
+      <label for="q2AnswerInput">2. Favourite Number (0–99)</label>
+
+      <input 
+        type="number" 
+        id="q2Answer"
+        min="0" 
+        max="99"
+        placeholder="Two digit number"
+      >
+    </div>
+
+    <div class="question" id="questionThree">
+      <label for="q3AnswerInput">3. Your Age (18–47)</label>
+
+      <input 
+        type="number"
+        id="q3Answer"
+        min="18" 
+        max="47"
+        placeholder="Your age"
+      >
+    </div>
+
+    <div class="question" id="questionFour">
+      <label>4. Date of Birth (No Year)</label>
+
+      <div class="dob" id="dobInputs">
+        <input 
+          type="number"
+          id="dobDay"
+          min="1"
+          max="31"
+          placeholder="DD"
+        >
+
+        <input 
+          type="number"
+          id="dobMonth"
+          min="1"
+          max="12"
+          placeholder="MM"
+        >
+      </div>
+    </div>
+
+  </section>
+
+  <button 
+    class="create-btn"
+    id="createProfileBtn"
+    type="button"
+  >
+    Create Profile
+  </button>
+
+</main>
+<script>
+const bioInput = document.getElementById("bioInput");
+const bioCounter = document.getElementById("bioCounter");
+
+bioInput.addEventListener("input", () => {
+  bioCounter.textContent = `${bioInput.value.length} / 150 characters`;
+});
+</script>
+<script>
+const q1Answer = document.getElementById("q1Answer");
+const q1Hint = document.getElementById("q1Hint");
+
+q1Answer.addEventListener("input", () => {
+  if (q1Answer.value.length > 10) {
+    q1Answer.value = q1Answer.value.slice(0, 10);
+  }
+});
+
+q1Hint.addEventListener("input", () => {
+  if (q1Hint.value.length > 50) {
+    q1Hint.value = q1Hint.value.slice(0, 50);
+  }
+});
+</script>
+<script>
+const favNo = document.getElementById("q2Answer");
+favNo.addEventListener("input", () => {
+  favNo.value = favNo.value.replace(/\D/g, "").slice(0, 2);
+  if (favNo.value !== "" && (favNo.value < 0 || favNo.value > 99)) {
+    favNo.value = "";
+  }
+});
+
+const age = document.getElementById("q3Answer");
+age.addEventListener("input", () => {
+  age.value = age.value.replace(/\D/g, "").slice(0, 2);
+});
+
+age.addEventListener("blur", () => {
+  if (age.value !== "") {
+    const num = Number(age.value);
+    if (num < 18 || num > 47) {
+      alert("Age must be between 18 and 47");
+      age.value = "";
+    }
+  }
+});
+
+const dobDay = document.getElementById("dobDay");
+dobDay.addEventListener("input", () => {
+  dobDay.value = dobDay.value.replace(/\D/g, "").slice(0, 2);
+  if (dobDay.value !== "" && (dobDay.value < 1 || dobDay.value > 31)) {
+    dobDay.value = "";
+  }
+});
+
+const dobMonth = document.getElementById("dobMonth");
+dobMonth.addEventListener("input", () => {
+  dobMonth.value = dobMonth.value.replace(/\D/g, "").slice(0, 2);
+  if (dobMonth.value !== "" && (dobMonth.value < 1 || dobMonth.value > 12)) {
+    dobMonth.value = "";
+  }
+});
+</script>
+<script>
+const q1 = document.getElementById("q1Answer");
+
+q1.addEventListener("input", () => {
+  q1.value = q1.value.replace(/[^a-zA-Z]/g, "");
+
+  q1.value = q1.value.toUpperCase();
+});
+</script>
+<script>
+const userName = document.getElementById("userName");
+const nameError = document.getElementById("nameError");
+
+userName.addEventListener("input", () => {
+  userName.value = userName.value.replace(/^\s+/g, "");
+
+  if (userName.value.length > 17) {
+    userName.value = userName.value.slice(0, 17);
+    nameError.textContent = "Name can be max 17 characters";
+  } else {
+    nameError.textContent = "";
+  }
+});
+
+
+</script>
+
+<script type="module" src="createprofile.js"></script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>

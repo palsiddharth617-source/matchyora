@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Create Account | Matchyora</title>
+
+  <link rel="stylesheet" href="signup.css" />
+</head>
+
+<body>
+
+  <main class="signup-container">
+
+    <section class="logo-section">
+      <img src="logo.jpeg" alt="Matchyora Logo" class="logo">
+      <h1>Matchyora</h1>
+      <p>Create your account</p>
+    </section>
+
+    <section class="form-section">
+      <form id="signupForm">
+
+        <label>Email</label>
+        <input type="email" id="email" placeholder="you@example.com" required>
+
+        <label>Password</label>
+        <input type="password" id="password" placeholder="Create password" required>
+
+        <div class="checkbox">
+          <input type="checkbox" id="ageCheck">
+          <label for="ageCheck">I am 18 years or older</label>
+        </div>
+
+        <p class="terms">
+          By continuing, you agree to our
+          <a href="term.html">Terms</a> &
+          <a href="privacy.html">Privacy Policy</a>
+        </p>
+
+        <button type="submit">Create Account</button>
+
+        <p class="error-text" id="errorMsg"></p>
+
+        <p class="login-text">
+          Already have an account?
+          <a href="login.html">Login</a>
+        </p>
+
+      </form>
+    </section>
+
+  </main>
+
+  <!-- Signup Logic -->
+  <script type="module" src="signup.js"></script>
+
+</body>
+</html>

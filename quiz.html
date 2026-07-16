@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Matchyora | Attempt Quiz</title>
+
+  <meta name="description" content="Attempt Matchyora quizzes and connect through meaningful answers instead of swipes.">
+  <meta name="keywords" content="Matchyora, quiz dating, attempt quiz, dating app">
+  <meta name="author" content="Matchyora">
+
+  <link rel="stylesheet" href="quiz.css">
+</head>
+
+<body>
+
+<button id="prevProfileBtn" class="side-btn left-btn">⟵</button>
+<button id="nextProfileBtn" class="side-btn right-btn">⟶</button>
+
+<div id="profileWrapper" class="profile-wrapper">
+
+  <header id="quizHeader">
+    <div class="header-top">
+      <h1 id="quizUserName">Username</h1>
+
+      <button id="saveProfileBtn" title="Save profile">⭐</button>
+    </div>
+    <img src="insta1.jpeg" alt="Instagram" id="instagramIcon">
+    
+
+    
+
+    
+    <div id="instagramPanel">
+      <span id="instagramId">@username</span>
+    </div>
+    
+  </header>
+
+  <section id="aboutSection">
+    <h2>About Me</h2>
+    <p id="aboutText">
+      Bio from user's profile will appear here.
+    </p>
+  </section>
+
+  <main id="quizSection">
+
+    <div class="quiz-card" id="qAge">
+      <h3>1. Age(18-47)</h3>
+      <input type="text" id="ageAnswer" placeholder="Enter age">
+      <button id="ageCheckBtn">Check Answer</button>
+    </div>
+
+    <div class="quiz-card" id="qFavNo">
+      <h3>2. Favourite Number(0-99)</h3>
+      <input type="text" id="favNoAnswer" placeholder="Enter number">
+      <button id="favNoCheckBtn">Check Answer</button>
+    </div>
+
+    <div class="quiz-card" id="qDob">
+      <h3>3. Date of Birth</h3>
+      <input type="text" id="dobAnswer" placeholder="DD / MM">
+      <button id="dobCheckBtn">Check Answer</button>
+    </div>
+
+    <div class="quiz-card" id="qIKYK">
+      <h3>4. If You Know You Know(One Word All Capital "First Alphabet is Revealed Automatically")</h3>
+      <p id="ikykyHint">Hint will appear here</p>
+      <input type="text" id="ikykyAnswer" placeholder="Your answer">
+      <button id="ikykyCheckBtn">Check Answer</button>
+    </div>
+
+    <button id="sendMessageBtn" disabled>
+      Send Message (Unlocking only after right answer all 4 of them)
+    </button>
+    
+
+  </main>
+
+</div>
+
+<nav id="bottomNav">
+  <button id="navSettings" class="nav-icon">⚙️</button>
+  <button id="navQuiz" class="nav-icon active">❓</button>
+  
+  <button id="navSaved" class="nav-icon">⭐</button>
+</nav>
+
+  
+<script>
+  document.getElementById("navChat")
+  ?.addEventListener("click", () => {
+    window.location.href = "chat.html";
+  });
+  document.getElementById("navSettings")
+  ?.addEventListener("click", () => {
+    window.location.href = "setting.html";
+  });
+  document.getElementById("navSaved")
+  ?.addEventListener("click", () => {
+    window.location.href = "saved.html";
+  });
+
+
+
+</script>
+<script type="module" src="quiz.js"></script>
+
+
+
+
+</body>
+</html>

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+<url>
+  <loc>https://matchyora.netlify.app/</loc>
+  <lastmod>2026-05-16</lastmod>
+  <priority>1.00</priority>
+</url>
+
+<url>
+  <loc>https://matchyora.netlify.app/createprofile.html</loc>
+  <lastmod>2026-05-16</lastmod>
+  <priority>0.80</priority>
+</url>
+
+<url>
+  <loc>https://matchyora.netlify.app/login.html</loc>
+  <lastmod>2026-05-16</lastmod>
+  <priority>0.80</priority>
+</url>
+
+<url>
+  <loc>https://matchyora.netlify.app/privacy.html</loc>
+  <lastmod>2026-05-16</lastmod>
+  <priority>0.80</priority>
+</url>
+
+<url>
+  <loc>https://matchyora.netlify.app/quiz.html</loc>
+  <lastmod>2026-05-16</lastmod>
+  <priority>0.80</priority>
+</url>
+
+<url>
+  <loc>https://matchyora.netlify.app/reset.html</loc>
+  <lastmod>2026-05-16</lastmod>
+  <priority>0.70</priority>
+</url>
+
+<url>
+  <loc>https://matchyora.netlify.app/saved.html</loc>
+  <lastmod>2026-05-16</lastmod>
+  <priority>0.70</priority>
+</url>
+
+<url>
+  <loc>https://matchyora.netlify.app/setting.html</loc>
+  <lastmod>2026-05-16</lastmod>
+  <priority>0.70</priority>
+</url>
+
+<url>
+  <loc>https://matchyora.netlify.app/term.html</loc>
+  <lastmod>2026-05-16</lastmod>
+  <priority>0.60</priority>
+</url>
+
+<url>
+  <loc>https://matchyora.netlify.app/signup.html</loc>
+  <lastmod>2026-05-16</lastmod>
+  <priority>0.60</priority>
+</url>
+
+</urlset>
