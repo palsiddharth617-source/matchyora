@@ -13,12 +13,7 @@ serverTimestamp
 } from "https://www.gstatic.com/firebasejs/10.7.1/firebase-firestore.js";
 
 const firebaseConfig = {
-  apiKey: "AIzaSyC2HBvM0Te0hQsHY23Pl-BuIwTnV_xP0ws",
-  authDomain: "matchyora.firebaseapp.com",
-  projectId: "matchyora",
-  storageBucket: "matchyora.firebasestorage.app",
-  messagingSenderId: "461050543675",
-  appId: "1:461050543675:web:293bfaf797d2fc9e8aa61e"
+  // fields are left blank intentionally for security reasons.
   
 };
 
@@ -390,7 +385,7 @@ ikykInput.placeholder = "_".repeat(length);
 }
 const originalCheckFunction = check;
 
-// override check()
+
 check = async function(isCorrect, btn) {
 
   if (isMatched) return;
@@ -405,7 +400,7 @@ check = async function(isCorrect, btn) {
     soundWrong();
   }
 
-  // ⭐ when all answers correct → reveal Zangi number
+  
   if (correctCount === 4 && current?.uid) {
 
     soundUnlock();
@@ -429,7 +424,7 @@ check = async function(isCorrect, btn) {
         return;
       }
 
-      // 🎉 SUCCESS — NUMBER REVEALED
+      
       sendBtn.disabled = false;
       sendBtn.innerText = "📞 Zangi: " + zangiNumber;
 

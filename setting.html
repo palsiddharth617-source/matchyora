@@ -193,14 +193,14 @@ bioInput.addEventListener("input", () => {
 const q1Answer = document.getElementById("q1Answer");
 const q1Hint = document.getElementById("q1Hint");
 
-// Answer: max 10 characters
+
 q1Answer.addEventListener("input", () => {
   if (q1Answer.value.length > 10) {
     q1Answer.value = q1Answer.value.slice(0, 10);
   }
 });
 
-// Hint: max 50 characters
+
 q1Hint.addEventListener("input", () => {
   if (q1Hint.value.length > 50) {
     q1Hint.value = q1Hint.value.slice(0, 50);
@@ -208,7 +208,7 @@ q1Hint.addEventListener("input", () => {
 });
 </script>
 <script>
-// Favourite Number (0–99)
+
 const favNo = document.getElementById("q2Answer");
 favNo.addEventListener("input", () => {
   favNo.value = favNo.value.replace(/\D/g, "").slice(0, 2);
@@ -217,13 +217,13 @@ favNo.addEventListener("input", () => {
   }
 });
 
-// Age (18–47)
+
 const age = document.getElementById("q3Answer");
 age.addEventListener("input", () => {
   age.value = age.value.replace(/\D/g, "").slice(0, 2);
 });
 
-// validate AFTER user finishes typing (when field loses focus)
+
 age.addEventListener("blur", () => {
   if (age.value !== "") {
     const num = Number(age.value);
@@ -234,7 +234,7 @@ age.addEventListener("blur", () => {
   }
 });
 
-// DOB Day (1–31)
+
 const dobDay = document.getElementById("dobDay");
 dobDay.addEventListener("input", () => {
   dobDay.value = dobDay.value.replace(/\D/g, "").slice(0, 2);
@@ -243,7 +243,7 @@ dobDay.addEventListener("input", () => {
   }
 });
 
-// DOB Month (1–12)
+
 const dobMonth = document.getElementById("dobMonth");
 dobMonth.addEventListener("input", () => {
   dobMonth.value = dobMonth.value.replace(/\D/g, "").slice(0, 2);
@@ -256,10 +256,10 @@ dobMonth.addEventListener("input", () => {
 const q1 = document.getElementById("q1Answer");
 
 q1.addEventListener("input", () => {
-  // Remove anything except letters
+ 
   q1.value = q1.value.replace(/[^a-zA-Z]/g, "");
 
-  // Convert to UPPERCASE (case-insensitive)
+  
   q1.value = q1.value.toUpperCase();
 });
 </script>
@@ -268,10 +268,10 @@ const userName = document.getElementById("userName");
 const nameError = document.getElementById("nameError");
 
 userName.addEventListener("input", () => {
-  // Trim extra spaces at start
+ 
   userName.value = userName.value.replace(/^\s+/g, "");
 
-  // Enforce 17 characters max
+  
   if (userName.value.length > 17) {
     userName.value = userName.value.slice(0, 17);
     nameError.textContent = "Name can be max 17 characters";
