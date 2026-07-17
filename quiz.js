@@ -390,7 +390,7 @@ check = async function(isCorrect, btn) {
 
   if (isMatched) return;
 
-  // run original answer logic first
+  
   if (isCorrect) {
     btn.innerText = "✅ Correct!";
     soundCorrect();
